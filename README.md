@@ -1,3 +1,5 @@
+
+
 <p align="center">
    <img src="assets/screenshot.png" alt="CCSwitch GUI 截图" width="705">
 </p>
@@ -16,3 +18,5 @@
 - **Windows 11** → `ccswitch-gui-win11.exe`
 
 双击运行即可，无需安装任何运行时。
+
+仅支持 64 位 Windows。
